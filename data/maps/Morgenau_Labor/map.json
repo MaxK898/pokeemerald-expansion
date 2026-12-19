@@ -42,6 +42,48 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Morgenau_Labor_EventScript_Finn",
       "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_MORGENAU_BALL_CHIMPEP",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 8,
+      "y": 2,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Morgenau_Labor_EventScript_BallChimpep",
+      "flag": "FLAG_SYS_POKEMON_GET"
+    },
+    {
+      "local_id": "LOCALID_MORGENAU_BALL_FLAMIAU",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 9,
+      "y": 2,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Morgenau_Labor_EventScript_BallFlamiau",
+      "flag": "FLAG_SYS_POKEMON_GET"
+    },
+    {
+      "local_id": "LOCALID_MORGENAU_BALL_PLINFA",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 10,
+      "y": 2,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Morgenau_Labor_EventScript_BallPlinfa",
+      "flag": "FLAG_SYS_POKEMON_GET"
     }
   ],
   "warp_events": [
