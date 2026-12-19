@@ -2,6 +2,14 @@
 #include "data.h"
 
 const u32 gTrainerFrontPic_None[] = INCGFX_U32("graphics/trainers/front_pics/none.png", ".4bpp.smol");
+const u32 gTrainerFrontPic_BaroninLena[] = INCGFX_U32("graphics/trainers/front_pics/baronin_lena.png", ".4bpp.smol");
+const u16 gTrainerPalette_BaroninLena[] = INCGFX_U16("graphics/trainers/front_pics/baronin_lena.png", ".gbapal");
+const u32 gTrainerFrontPic_ProfessorinRhea[] = INCGFX_U32("graphics/trainers/front_pics/professorin_rhea.png", ".4bpp.smol");
+const u16 gTrainerPalette_ProfessorinRhea[] = INCGFX_U16("graphics/trainers/front_pics/professorin_rhea.png", ".gbapal");
+const u32 gTrainerFrontPic_RivaleFinn[] = INCGFX_U32("graphics/trainers/front_pics/rivale_finn.png", ".4bpp.smol");
+const u16 gTrainerPalette_RivaleFinn[] = INCGFX_U16("graphics/trainers/front_pics/rivale_finn.png", ".gbapal");
+const u32 gTrainerFrontPic_DonnerwachtRuepel[] = INCGFX_U32("graphics/trainers/front_pics/donnerwacht_ruepel.png", ".4bpp.smol");
+const u16 gTrainerPalette_DonnerwachtRuepel[] = INCGFX_U16("graphics/trainers/front_pics/donnerwacht_ruepel.png", ".gbapal");
 const u16 gTrainerPalette_None[] = INCGFX_U16("graphics/trainers/palettes/none.pal", ".gbapal");
 
 const u32 gTrainerFrontPic_Hiker[] = INCGFX_U32("graphics/trainers/front_pics/hiker.png", ".4bpp.smol");
@@ -585,6 +593,22 @@ const union AnimCmd *const sBackAnims_OldManPokedude[] = {
 
 const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
 {
+    [TRAINER_PIC_BARONIN_LENA] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_BaroninLena, gTrainerPalette_BaroninLena),
+    },
+    [TRAINER_PIC_PROFESSORIN_RHEA] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ProfessorinRhea, gTrainerPalette_ProfessorinRhea),
+    },
+    [TRAINER_PIC_RIVALE_FINN] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_RivaleFinn, gTrainerPalette_RivaleFinn),
+    },
+    [TRAINER_PIC_DONNERWACHT_RUEPEL] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_DonnerwachtRuepel, gTrainerPalette_DonnerwachtRuepel),
+    },
     [TRAINER_PIC_NONE] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_None, gTrainerPalette_None),

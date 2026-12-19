@@ -320,6 +320,10 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Bruno;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Brock;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Misty;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LtSurge;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BaroninLena;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ProfessorinRhea;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RivaleFinn;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DonnerwachtRuepel;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Erika;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Koga;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Sabrina;
@@ -725,6 +729,10 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_BROCK]                    = &gObjectEventGraphicsInfo_Brock,
     [OBJ_EVENT_GFX_MISTY]                    = &gObjectEventGraphicsInfo_Misty,
     [OBJ_EVENT_GFX_LT_SURGE]                 = &gObjectEventGraphicsInfo_LtSurge,
+    [OBJ_EVENT_GFX_BARONIN_LENA] = &gObjectEventGraphicsInfo_BaroninLena,
+    [OBJ_EVENT_GFX_PROFESSORIN_RHEA] = &gObjectEventGraphicsInfo_ProfessorinRhea,
+    [OBJ_EVENT_GFX_RIVALE_FINN] = &gObjectEventGraphicsInfo_RivaleFinn,
+    [OBJ_EVENT_GFX_DONNERWACHT_RUEPEL] = &gObjectEventGraphicsInfo_DonnerwachtRuepel,
     [OBJ_EVENT_GFX_ERIKA]                    = &gObjectEventGraphicsInfo_Erika,
     [OBJ_EVENT_GFX_KOGA]                     = &gObjectEventGraphicsInfo_Koga,
     [OBJ_EVENT_GFX_SABRINA]                  = &gObjectEventGraphicsInfo_Sabrina,
