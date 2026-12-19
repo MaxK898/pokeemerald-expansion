@@ -50,8 +50,17 @@ Morgenau_EventScript_Junge::
 	msgbox Morgenau_Text_Junge, MSGBOX_NPC
 	end
 
-Morgenau_EventScript_Wirtin::
-	msgbox Morgenau_Text_Wirtin, MSGBOX_NPC
+Morgenau_EventScript_Ruepel::
+	lock
+	faceplayer
+	goto_if_set FLAG_BADGE01_GET, Morgenau_EventScript_RuepelNachOrden
+	msgbox Morgenau_Text_Ruepel, MSGBOX_DEFAULT
+	release
+	end
+
+Morgenau_EventScript_RuepelNachOrden::
+	msgbox Morgenau_Text_RuepelNachOrden, MSGBOX_DEFAULT
+	release
 	end
 
 @ ---------------------------------------------------------------
@@ -70,8 +79,8 @@ Morgenau_EventScript_SchildGasthaus::
 	msgbox Morgenau_Text_SchildGasthaus, MSGBOX_SIGN
 	end
 
-Morgenau_EventScript_Aushang::
-	msgbox Morgenau_Text_Aushang, MSGBOX_SIGN
+Morgenau_EventScript_SchildArena::
+	msgbox Morgenau_Text_SchildArena, MSGBOX_SIGN
 	end
 
 @ ---------------------------------------------------------------
@@ -101,13 +110,20 @@ Morgenau_Text_Junge:
 	.string "Sie suchen nach Fremden.\n"
 	.string "Du bist doch von hier, oder?$"
 
-Morgenau_Text_Wirtin:
-	.string "Du bist ja endlich wach!\n"
-	.string "Wir haben dich bewusstlos am\l"
-	.string "Ortsrand gefunden.\p"
-	.string "Professorin Rhea wollte dich\n"
-	.string "sprechen. Ihr Labor ist unten\l"
-	.string "im Süden des Dorfes.$"
+Morgenau_Text_Ruepel:
+	.string "DONNERWACHT: Halt! Ich habe dich\n"
+	.string "hier noch nie gesehen.\p"
+	.string "Fremde werden mitgenommen.\n"
+	.string "Befehl der Baronin.\p"
+	.string "… Aber heute habe ich frei.\n"
+	.string "Verschwinde, bevor ich es mir\l"
+	.string "anders überlege!$"
+
+Morgenau_Text_RuepelNachOrden:
+	.string "DONNERWACHT: Du trägst Lenas\n"
+	.string "Orden? Hmpf.\p"
+	.string "Ich behalte dich trotzdem im\n"
+	.string "Auge, Fremder.$"
 
 Morgenau_Text_Ortsschild:
 	.string "MORGENAU\n"
@@ -119,9 +135,6 @@ Morgenau_Text_SchildLabor:
 Morgenau_Text_SchildGasthaus:
 	.string "GASTHAUS ZUR MORGENRÖTE$"
 
-Morgenau_Text_Aushang:
-	.string "AUSHANG DER BARONIE\p"
-	.string "Im Namen von Imperator Valdor:\n"
-	.string "Fremde sind sofort der\l"
-	.string "Donnerwacht zu melden!\p"
-	.string "Gezeichnet: Baronin Lena$"
+Morgenau_Text_SchildArena:
+	.string "ARENA VON MORGENAU\n"
+	.string "Baronin: LENA$"

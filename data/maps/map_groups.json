@@ -74,7 +74,8 @@
     "gMapGroup_IndoorFiveIslandRoute_Frlg",
     "gMapGroup_IndoorTwoIslandRoute_Frlg",
     "gMapGroup_IndoorSixIslandRoute_Frlg",
-    "gMapGroup_IndoorSevenIslandRoute_Frlg"
+    "gMapGroup_IndoorSevenIslandRoute_Frlg",
+    "gMapGroup_IndoorMorgenau"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -1161,5 +1162,10 @@
   ],
   "gMapGroup_IndoorSevenIslandRoute_Frlg": [
     "SevenIsland_SevaultCanyon_House_Frlg"
+  ],
+  "gMapGroup_IndoorMorgenau": [
+    "Morgenau_Gasthaus",
+    "Morgenau_Labor",
+    "Morgenau_Arena"
   ]
 }

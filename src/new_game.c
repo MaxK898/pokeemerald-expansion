@@ -138,8 +138,8 @@ static void WarpToTruck(void)
     if (IS_FRLG)
         SetWarpDestination(MAP_GROUP(MAP_PALLET_TOWN_PLAYERS_HOUSE_2F), MAP_NUM(MAP_PALLET_TOWN_PLAYERS_HOUSE_2F), WARP_ID_NONE, 6, 6);
     else
-        // Weltenbruch: Neues Spiel startet in Morgenau vor dem Gasthaus (Prolog folgt später)
-        SetWarpDestination(MAP_GROUP(MAP_MORGENAU), MAP_NUM(MAP_MORGENAU), WARP_ID_NONE, 5, 9);
+        // Weltenbruch: Neues Spiel startet im Gasthaus von Morgenau (Prolog folgt später)
+        SetWarpDestination(MAP_GROUP(MAP_MORGENAU_GASTHAUS), MAP_NUM(MAP_MORGENAU_GASTHAUS), WARP_ID_NONE, 6, 4);
     WarpIntoMap();
 }
 
