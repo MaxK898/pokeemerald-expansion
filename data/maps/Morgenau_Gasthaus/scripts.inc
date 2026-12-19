@@ -43,6 +43,15 @@ Morgenau_Gasthaus_EventScript_NachNiederlage::
 	releaseall
 	end
 
+@ TEST-HELFER für Demo-Versionen: gibt 999 Sonderbonbons. Vor der Veröffentlichung entfernen.
+Morgenau_Gasthaus_EventScript_Tester::
+	lock
+	faceplayer
+	msgbox Morgenau_Gasthaus_Text_Tester, MSGBOX_DEFAULT
+	giveitem ITEM_RARE_CANDY, 999
+	release
+	end
+
 Morgenau_Gasthaus_EventScript_Gast::
 	msgbox Morgenau_Gasthaus_Text_Gast, MSGBOX_NPC
 	end
@@ -75,6 +84,11 @@ Morgenau_Gasthaus_Text_WirtinFertig:
 
 Morgenau_Gasthaus_Text_WirtinNein:
 	.string "Na gut. Pass auf dich auf!$"
+
+Morgenau_Gasthaus_Text_Tester:
+	.string "TEST-HELFER: Keine Lust zu trainieren?\n"
+	.string "Hier, nimm so viele Bonbons, wie du\l"
+	.string "tragen kannst!$"
 
 Morgenau_Gasthaus_Text_Gast:
 	.string "Seltsam … Ich wollte gestern noch\n"
