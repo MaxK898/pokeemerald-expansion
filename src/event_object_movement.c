@@ -538,10 +538,6 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_PlayerFrlg,            OBJ_EVENT_PAL_TAG_PLAYER_GREEN},
     {gObjectEventPal_PlayerReflectionFrlg,  OBJ_EVENT_PAL_TAG_PLAYER_GREEN_REFLECTION},
     {gObjectEventPal_NpcBlue,               OBJ_EVENT_PAL_TAG_NPC_BLUE},
-    {gObjectEventPal_BaroninLena, OBJ_EVENT_PAL_TAG_BARONIN_LENA},
-    {gObjectEventPal_ProfessorinRhea, OBJ_EVENT_PAL_TAG_PROFESSORIN_RHEA},
-    {gObjectEventPal_RivaleFinn, OBJ_EVENT_PAL_TAG_RIVALE_FINN},
-    {gObjectEventPal_DonnerwachtRuepel, OBJ_EVENT_PAL_TAG_DONNERWACHT_RUEPEL},
     {gObjectEventPal_NpcPink,               OBJ_EVENT_PAL_TAG_NPC_PINK},
     {gObjectEventPal_NpcGreen,              OBJ_EVENT_PAL_TAG_NPC_GREEN},
     {gObjectEventPal_NpcWhite,              OBJ_EVENT_PAL_TAG_NPC_WHITE},
@@ -553,6 +549,11 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_SSAnne,                OBJ_EVENT_PAL_TAG_SS_ANNE},
     {gObjectEventPal_Seagallop,             OBJ_EVENT_PAL_TAG_SEAGALLOP},
 #endif // IS_FRLG
+    // Weltenbruch: eigene Figuren (außerhalb des FRLG-Blocks, sonst fehlen sie im Smaragd-Bau)
+    {gObjectEventPal_BaroninLena, OBJ_EVENT_PAL_TAG_BARONIN_LENA},
+    {gObjectEventPal_ProfessorinRhea, OBJ_EVENT_PAL_TAG_PROFESSORIN_RHEA},
+    {gObjectEventPal_RivaleFinn, OBJ_EVENT_PAL_TAG_RIVALE_FINN},
+    {gObjectEventPal_DonnerwachtRuepel, OBJ_EVENT_PAL_TAG_DONNERWACHT_RUEPEL},
 #if OW_FOLLOWERS_POKEBALLS
     {gObjectEventPal_MasterBall,            OBJ_EVENT_PAL_TAG_BALL_MASTER},
     {gObjectEventPal_UltraBall,             OBJ_EVENT_PAL_TAG_BALL_ULTRA},

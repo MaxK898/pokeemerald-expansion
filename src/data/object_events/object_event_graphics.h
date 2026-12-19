@@ -504,14 +504,6 @@ const u16 gObjectEventPic_Lorelei[] = INCGFX_U16("graphics/object_events/pics/pe
 const u16 gObjectEventPic_Erika[] = INCGFX_U16("graphics/object_events/pics/people/erika.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u16 gObjectEventPic_Koga[] = INCGFX_U16("graphics/object_events/pics/people/koga.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u16 gObjectEventPic_Brock[] = INCGFX_U16("graphics/object_events/pics/people/brock.png", ".4bpp", "-mwidth 2 -mheight 4");
-const u16 gObjectEventPic_BaroninLena[] = INCGFX_U16("graphics/object_events/pics/people/baronin_lena.png", ".4bpp", "-mwidth 2 -mheight 4");
-const u16 gObjectEventPal_BaroninLena[] = INCGFX_U16("graphics/object_events/pics/people/baronin_lena.png", ".gbapal");
-const u16 gObjectEventPic_ProfessorinRhea[] = INCGFX_U16("graphics/object_events/pics/people/professorin_rhea.png", ".4bpp", "-mwidth 2 -mheight 4");
-const u16 gObjectEventPal_ProfessorinRhea[] = INCGFX_U16("graphics/object_events/pics/people/professorin_rhea.png", ".gbapal");
-const u16 gObjectEventPic_RivaleFinn[] = INCGFX_U16("graphics/object_events/pics/people/rivale_finn.png", ".4bpp", "-mwidth 2 -mheight 4");
-const u16 gObjectEventPal_RivaleFinn[] = INCGFX_U16("graphics/object_events/pics/people/rivale_finn.png", ".gbapal");
-const u16 gObjectEventPic_DonnerwachtRuepel[] = INCGFX_U16("graphics/object_events/pics/people/donnerwacht_ruepel.png", ".4bpp", "-mwidth 2 -mheight 4");
-const u16 gObjectEventPal_DonnerwachtRuepel[] = INCGFX_U16("graphics/object_events/pics/people/donnerwacht_ruepel.png", ".gbapal");
 const u16 gObjectEventPic_LtSurge[] = INCGFX_U16("graphics/object_events/pics/people/lt_surge.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u16 gObjectEventPic_Bill[] = INCGFX_U16("graphics/object_events/pics/people/bill.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u16 gObjectEventPic_LittleBoyFrlg[] = INCGFX_U16("graphics/object_events/pics/people/little_boy_frlg.png", ".4bpp", "-mwidth 2 -mheight 2");
@@ -641,3 +633,12 @@ const u16 gObjectEventPic_PidgeyOld[] = INCGFX_U16("graphics/object_events/pics/
 const u16 gObjectEventPic_ClefairyOld[] = INCGFX_U16("graphics/object_events/pics/pokemon_old/clefairy.png", ".4bpp", "-mwidth 2 -mheight 2");
 
 #endif // IS_FRLG
+// Weltenbruch: eigene Figuren (gilt für alle Spielversionen)
+const u16 gObjectEventPic_BaroninLena[] = INCGFX_U16("graphics/object_events/pics/people/baronin_lena.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_BaroninLena[] = INCGFX_U16("graphics/object_events/pics/people/baronin_lena.png", ".gbapal");
+const u16 gObjectEventPic_ProfessorinRhea[] = INCGFX_U16("graphics/object_events/pics/people/professorin_rhea.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_ProfessorinRhea[] = INCGFX_U16("graphics/object_events/pics/people/professorin_rhea.png", ".gbapal");
+const u16 gObjectEventPic_RivaleFinn[] = INCGFX_U16("graphics/object_events/pics/people/rivale_finn.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_RivaleFinn[] = INCGFX_U16("graphics/object_events/pics/people/rivale_finn.png", ".gbapal");
+const u16 gObjectEventPic_DonnerwachtRuepel[] = INCGFX_U16("graphics/object_events/pics/people/donnerwacht_ruepel.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_DonnerwachtRuepel[] = INCGFX_U16("graphics/object_events/pics/people/donnerwacht_ruepel.png", ".gbapal");

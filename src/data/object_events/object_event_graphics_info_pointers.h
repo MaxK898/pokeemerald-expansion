@@ -729,10 +729,6 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_BROCK]                    = &gObjectEventGraphicsInfo_Brock,
     [OBJ_EVENT_GFX_MISTY]                    = &gObjectEventGraphicsInfo_Misty,
     [OBJ_EVENT_GFX_LT_SURGE]                 = &gObjectEventGraphicsInfo_LtSurge,
-    [OBJ_EVENT_GFX_BARONIN_LENA] = &gObjectEventGraphicsInfo_BaroninLena,
-    [OBJ_EVENT_GFX_PROFESSORIN_RHEA] = &gObjectEventGraphicsInfo_ProfessorinRhea,
-    [OBJ_EVENT_GFX_RIVALE_FINN] = &gObjectEventGraphicsInfo_RivaleFinn,
-    [OBJ_EVENT_GFX_DONNERWACHT_RUEPEL] = &gObjectEventGraphicsInfo_DonnerwachtRuepel,
     [OBJ_EVENT_GFX_ERIKA]                    = &gObjectEventGraphicsInfo_Erika,
     [OBJ_EVENT_GFX_KOGA]                     = &gObjectEventGraphicsInfo_Koga,
     [OBJ_EVENT_GFX_SABRINA]                  = &gObjectEventGraphicsInfo_Sabrina,
@@ -799,6 +795,11 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_DEOXYS_N]                 = &gObjectEventGraphicsInfo_DeoxysN,
     [OBJ_EVENT_GFX_SS_ANNE]                  = &gObjectEventGraphicsInfo_SSAnne,
 #endif // IS_FRLG
+// Weltenbruch: eigene Figuren (gilt für alle Spielversionen)
+    [OBJ_EVENT_GFX_BARONIN_LENA] = &gObjectEventGraphicsInfo_BaroninLena,
+    [OBJ_EVENT_GFX_PROFESSORIN_RHEA] = &gObjectEventGraphicsInfo_ProfessorinRhea,
+    [OBJ_EVENT_GFX_RIVALE_FINN] = &gObjectEventGraphicsInfo_RivaleFinn,
+    [OBJ_EVENT_GFX_DONNERWACHT_RUEPEL] = &gObjectEventGraphicsInfo_DonnerwachtRuepel,
 };
 
 const struct ObjectEventGraphicsInfo *const gMauvilleOldManGraphicsInfoPointers[] = {
