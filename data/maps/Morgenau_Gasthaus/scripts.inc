@@ -30,6 +30,19 @@ Morgenau_Gasthaus_EventScript_WirtinNein::
 	release
 	end
 
+@ Nach einer Niederlage (aufgerufen aus src/field_screen_effect.c)
+Morgenau_Gasthaus_EventScript_NachNiederlage::
+	lockall
+	textcolor NPC_TEXT_COLOR_FEMALE
+	applymovement LOCALID_MORGENAU_WIRTIN, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	msgbox Morgenau_Gasthaus_Text_NachNiederlage, MSGBOX_DEFAULT
+	call Common_EventScript_OutOfCenterPartyHeal
+	msgbox Morgenau_Gasthaus_Text_WirtinFertig, MSGBOX_DEFAULT
+	fadedefaultbgm
+	releaseall
+	end
+
 Morgenau_Gasthaus_EventScript_Gast::
 	msgbox Morgenau_Gasthaus_Text_Gast, MSGBOX_NPC
 	end
@@ -51,6 +64,10 @@ Morgenau_Gasthaus_Text_WirtinAusruhen:
 	.string "“Zur Morgenröte”!\p"
 	.string "Deine Pokémon sehen müde aus.\n"
 	.string "Wollt ihr euch ausruhen?$"
+
+Morgenau_Gasthaus_Text_NachNiederlage:
+	.string "Du meine Güte, was ist passiert?\n"
+	.string "Ruht euch erst mal aus!$"
 
 Morgenau_Gasthaus_Text_WirtinFertig:
 	.string "So, alle wieder fit!\n"

@@ -77,6 +77,12 @@ bool32 IsLastHealLocationPlayerHouse()
     return FALSE;
 }
 
+// Weltenbruch: Wiedereinstieg im Gasthaus von Morgenau
+bool32 IsLastHealLocationGasthaus(void)
+{
+    return IsLastHealLocation(HEAL_LOCATION_MORGENAU);
+}
+
 u32 GetHealNpcLocalId(u32 healLocationId)
 {
     if (healLocationId == HEAL_LOCATION_NONE || healLocationId >= NUM_HEAL_LOCATIONS)
